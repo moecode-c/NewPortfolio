@@ -1,9 +1,9 @@
 export const profile = {
   name: 'Mohammed Essam El Din',
   shortName: 'Mohammed Essam',
-  title: 'SWE @ El Zatuna | Full-Stack Developer @ Mezatech',
+  title: 'SWE @ El Zatuna | SW Tech Lead @ Tawsela | IBM SkillsBuild Student Ambassador',
   tagline:
-    'Building large-scale platforms with clean, scalable code. Full-stack developer focused on real-world impact, usability, and maintainability.',
+    'Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
   email: 'mohammedessameldincs@gmail.com',
   phone: '+201022138836',
   website: 'https://moeportfoliov2.vercel.app/',
@@ -16,15 +16,33 @@ export const profile = {
   resumePath: '/moe-cv.pdf',
   location: 'Cairo, Egypt',
   profile:
-    'SWE at El Zatuna and Full-Stack Developer Intern at Mezatech. I enjoy solving real problems, writing clean and scalable code, and building systems that are easy to use and maintain.',
+    'SWE @ El Zatuna | SW Tech Lead @ Tawsela | IBM SkillsBuild Student Ambassador. Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
   education: {
     degree: 'Bachelor of Computer Science',
     institution: 'Misr International University',
     timeline: '09/2024 – 08/2028',
-    gpa: '3.7',
+    gpa: '3.8',
     courses: ['Web Development', 'Data Structures & Algorithms', 'Object Oriented Programming'],
   },
   experience: [
+    {
+      role: 'Software Tech Lead',
+      company: 'Tawsela (Ride-Hailing Platform)',
+      timeline: '02/2026 – Present',
+      location: 'Cairo, Egypt',
+      bullets: [
+        'Leading technical development of the Tawsela ride-hailing platform including rider/driver apps and admin dashboard.',
+      ],
+    },
+    {
+      role: 'IBM SkillsBuild Student Ambassador',
+      company: 'IBM',
+      timeline: '03/2026 – Present',
+      location: 'Cairo, Egypt',
+      bullets: [
+        'Promoted IBM SkillsBuild and engaged students through 5+ events.',
+      ],
+    },
     {
       role: 'Teaching Co-Assistant',
       company: 'Misr International University',
@@ -40,7 +58,7 @@ export const profile = {
       timeline: '12/2025 – Present',
       location: 'Cairo, Egypt',
       bullets: [
-        'Build and maintain a courses platform serving 1000+ learners using Laravel, PHP, SQL, and Blade.',
+        'Build and maintain a courses platform using Laravel, PHP, SQL, and Blade. Supporting 800+ students.',
         'Deliver features in an Agile (Scrum) team, improving platform performance and usability.',
       ],
     },
@@ -77,10 +95,12 @@ export const profile = {
     },
   ],
   skills: {
+    'AI Tools & Agent Systems': ['Antigravity', 'Codex', 'Claude', 'Multi-Agent Systems', 'Claude Hooks', 'AI Workflow Orchestration'],
     'Front-End Development': ['HTML', 'CSS', 'JavaScript', 'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand'],
-    'Mobile Development': ['React Native',"Expo"],
+    'Mobile Development': ['React Native', 'Flutter', 'Expo'],
     'Back-End Development': ['Node.js', 'Express.js', 'PHP', 'Laravel', 'MongoDB', 'SQL'],
-    'DevOps & Cloud': ['Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Render', 'Cloudflare R2', 'Supabase', 'Git', 'GitHub'],
+    'DevOps & Cloud': ['Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Render', 'Cloudflare R2', 'Cloudinary', 'Supabase', 'Git', 'GitHub'],
+    'AI & Machine Learning': ['AI Basics', 'Prompt Engineering', 'NLP Basics', 'LLM API Integration'],
     '3D & Design Tools': ['Spline', 'Three.js', 'Blender'],
     'Programming Languages': ['JavaScript', 'PHP', 'C++', 'Java', 'Python'],
     'Project Management & Methodologies': ['Agile (Scrum)', 'Jira', 'Linear'],
@@ -107,13 +127,13 @@ export const profile = {
   ],
   extracurriculars: [
     {
-      role: 'Head Technical Coach',
-      org: 'MSP Tech Club - MIU',
+      role: 'Head of Technology',
+      org: 'Microsoft Student Partners (MSP)',
       timeline: '08/2025 – Present',
     },
     {
-      role: 'Co-Head Technical Coach',
-      org: 'MSP Tech Club - MIU',
+      role: 'Co-Head of Technology',
+      org: 'Microsoft Student Partners (MSP)',
       timeline: '01/2025 – 07/2025',
     },
     {
