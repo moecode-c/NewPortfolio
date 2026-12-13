@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Mohammed Essam El Din',
   shortName: 'Mohammed Essam',
-  title: 'SWE @ El Zatuna | SW Tech Lead @ Tawsela | IBM SkillsBuild Student Ambassador',
+  title: 'CTO & Co-founder @ Datshy | SWE @ El Zatuna | Vice President @ MSP MIU | Specialist @ Codeforces',
   tagline:
     'Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
   email: 'mohammedessameldincs@gmail.com',
@@ -10,13 +10,13 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mohammed-essam-el-din-716b64364/',
   github: 'https://github.com/moecode-c',
   codeContent: {
-    youtube: 'https://www.youtube.com/c/codingtutorialMIU',
+    youtube: 'https://www.youtube.com/@codingtutorialMIU',
     branding: 'codingtutorialMIU',
   },
   resumePath: '/moe-cv.pdf',
   location: 'Cairo, Egypt',
   profile:
-    'SWE @ El Zatuna | SW Tech Lead @ Tawsela | IBM SkillsBuild Student Ambassador. Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
+    'CTO & Co-founder @ Datshy | SWE @ El Zatuna | Vice President @ MSP MIU | Specialist @ Codeforces. Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
   education: {
     degree: 'Bachelor of Computer Science',
     institution: 'Misr International University',
@@ -26,12 +26,14 @@ export const profile = {
   },
   experience: [
     {
-      role: 'Software Tech Lead',
-      company: 'Tawsela (Ride-Hailing Platform)',
-      timeline: '02/2026 – Present',
+      role: 'CTO & Co-founder',
+      company: 'Datshy',
+      timeline: '11/2026 – Present',
       location: 'Cairo, Egypt',
       bullets: [
-        'Leading technical development of the Tawsela ride-hailing platform including rider/driver apps and admin dashboard.',
+        'Lead engineering for a live quiz, assignment and evaluation platform for organizations, in production at datshy.com.',
+        'Built the live quiz engine, which handles up to 500 players at once.',
+        'Own the full stack: React and TypeScript front end, Express and MongoDB API, Socket.io live quizzes, React Native app, CI and deployment.',
       ],
     },
     {
@@ -41,6 +43,7 @@ export const profile = {
       location: 'Cairo, Egypt',
       bullets: [
         'Promoted IBM SkillsBuild and engaged students through 5+ events.',
+        'Earned the IBM SkillsBuild Student Ambassador Contributor badge (November 2026).',
       ],
     },
     {
@@ -55,17 +58,29 @@ export const profile = {
     {
       role: 'Software Engineer',
       company: 'El Zatuna',
-      timeline: '12/2025 – Present',
+      timeline: '01/2026 – Present',
       location: 'Cairo, Egypt',
       bullets: [
         'Build and maintain a courses platform using Laravel, PHP, SQL, and Blade. Supporting 800+ students.',
         'Deliver features in an Agile (Scrum) team, improving platform performance and usability.',
+        'Scaffolded the intern management system and planned the development tasks for the 2026 internship programme.',
+      ],
+    },
+    {
+      role: 'DevSecOps & Development Lead Engineer',
+      company: 'Digital Twin',
+      timeline: '02/2026 – 09/2026',
+      location: 'Cairo, Egypt',
+      bullets: [
+        'Led development of the InWay ride-hailing platform: rider app, captain app, admin dashboard and API.',
+        'Shipped mobile apps to the App Store and Google Play, including EduGuide, Ustazy, Fix&Clean, CliniCa and GlowUp.',
+        'Ran release pipelines with Expo EAS and Codemagic, and led the CliniCa migration from PostgreSQL to MongoDB.',
       ],
     },
     {
       role: 'Full-Stack Developer Intern',
       company: 'Mezatech',
-      timeline: '11/2025 – 02/2026',
+      timeline: '12/2025 – 02/2026',
       location: 'Cairo, Egypt',
       bullets: [
         'Built web apps with Laravel, PHP, Next.js, and TypeScript using Docker & Docker Compose.',
@@ -86,7 +101,7 @@ export const profile = {
     {
       role: 'Tutor / Instructor',
       company: 'Freelance',
-      timeline: '04/2024 – Present',
+      timeline: '05/2024 – 10/2026',
       location: 'Cairo, Egypt',
       bullets: [
         'Tutored 350+ students across C++, Java, web development, DSA, mathematics, physics, and statistics.',
@@ -95,14 +110,16 @@ export const profile = {
     },
   ],
   skills: {
-    'AI Tools & Agent Systems': ['Antigravity', 'Codex', 'Claude', 'Multi-Agent Systems', 'Claude Hooks', 'AI Workflow Orchestration'],
-    'Front-End Development': ['HTML', 'CSS', 'JavaScript', 'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand'],
-    'Mobile Development': ['React Native', 'Flutter', 'Expo'],
-    'Back-End Development': ['Node.js', 'Express.js', 'PHP', 'Laravel', 'MongoDB', 'SQL'],
-    'DevOps & Cloud': ['Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Render', 'Cloudflare R2', 'Cloudinary', 'Supabase', 'Git', 'GitHub'],
+    'AI Tools & Agent Systems': ['Antigravity', 'Codex', 'Claude', 'Multi-Agent Systems', 'Claude Hooks', 'AI Workflow Orchestration', 'Claude Code'],
+    'Front-End Development': ['HTML', 'CSS', 'JavaScript', 'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'React Query', 'Framer Motion', 'Internationalization (RTL)'],
+    'Mobile Development': ['React Native', 'Flutter', 'Expo', 'App Store & Google Play Releases'],
+    'Back-End Development': ['Node.js', 'Express.js', 'NestJS', 'Socket.io', 'Prisma', 'PHP', 'Laravel', 'MongoDB', 'SQL'],
+    'DevOps & Cloud': ['Docker', 'Docker Compose', 'Vercel', 'Netlify', 'Render', 'Cloudflare R2', 'Cloudinary', 'Supabase', 'Firebase', 'Git', 'GitHub', 'GitHub Actions (CI/CD)', 'Expo EAS', 'Codemagic'],
     'AI & Machine Learning': ['AI Basics', 'Prompt Engineering', 'NLP Basics', 'LLM API Integration'],
     '3D & Design Tools': ['Spline', 'Three.js', 'Blender'],
-    'Programming Languages': ['JavaScript', 'PHP', 'C++', 'Java', 'Python'],
+    'Programming Languages': ['JavaScript', 'TypeScript', 'PHP', 'C++', 'Java', 'Python', 'Dart'],
+    'Testing & Quality': ['Jest', 'Vitest', 'Playwright', 'CodeQL'],
+    'Competitive Programming': ['Codeforces Specialist (1452)', 'Graphs', 'Dynamic Programming', 'Number Theory', 'Binary Search'],
     'Project Management & Methodologies': ['Agile (Scrum)', 'Jira', 'Linear'],
     'Soft Skills': ['Active Listening', 'Teamwork', 'Dependability', 'Motivation', 'Flexibility', 'Patience', 'Communication', 'Adaptability', 'Creativity', 'Leadership'],
     'Languages': ['Arabic (Native)', 'English (C1)'],
@@ -127,9 +144,20 @@ export const profile = {
   ],
   extracurriculars: [
     {
+      role: 'Vice President',
+      org: 'Microsoft Student Partners (MSP)',
+      timeline: '07/2026 – Present',
+    },
+    {
+      role: 'Mentee, ElevateMe Program (FY27)',
+      org: 'PwC Middle East',
+      timeline: '10/2026 – Present',
+    },
+    {
       role: 'Head of Technology',
       org: 'Microsoft Student Partners (MSP)',
-      timeline: '08/2025 – Present',
+      timeline: '08/2025 – 07/2026',
+      description: 'Organized 10+ technical sessions, led a hackathon, and served as a hackathon judge.',
     },
     {
       role: 'Co-Head of Technology',

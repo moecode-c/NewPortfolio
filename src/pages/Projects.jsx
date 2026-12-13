@@ -8,19 +8,19 @@ import ProjectModal from '../components/ProjectModal'
 const FILTER_GROUPS = [
   {
     name: 'Mobile',
-    matches: ['react native', 'expo', 'sockets'],
+    matches: ['react native', 'expo', 'flutter'],
   },
   {
     name: 'Front-End',
-    matches: ['react', 'next.js', 'typescript', 'css', 'framer', 'zustand', 'api', 'blade', 'dashboard', 'pixel art', 'gamification'],
+    matches: ['react', 'next.js', 'typescript', 'css', 'framer', 'zustand', 'api', 'blade', 'dashboard', 'pixel art', 'gamification', 'tailwind', 'material ui', 'gsap', 'vite'],
   },
   {
     name: 'Back-End',
-    matches: ['mern', 'node', 'mongodb', 'express', 'php', 'laravel', 'sql', 'nestjs', 'payments', 'fullstack', 'docker'],
+    matches: ['mern', 'node', 'mongodb', 'express', 'php', 'laravel', 'sql', 'nestjs', 'payments', 'fullstack', 'docker', 'socket.io', 'prisma', 'firebase', 'cloudflare'],
   },
   {
     name: 'AI / Data',
-    matches: ['ai', 'machine learning', 'algorithms'],
+    matches: ['ai', 'machine learning', 'algorithms', 'competitive programming'],
   },
   {
     name: '3D / Creative',
@@ -28,7 +28,7 @@ const FILTER_GROUPS = [
   },
   {
     name: 'Languages',
-    matches: ['python', 'java', 'oop'],
+    matches: ['python', 'java', 'oop', 'c++'],
   },
 ]
 

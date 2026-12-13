@@ -20,6 +20,7 @@ const Home = () => {
   const loopBrands = [
     { node: <span className="font-semibold text-neon">React</span> },
     { node: <span className="font-semibold text-neon">MERN</span> },
+    { node: <span className="font-semibold text-neon">React Native</span> },
     { node: <span className="font-semibold text-neon">Three.js</span> },
     { node: <span className="font-semibold text-neon">TypeScript</span> },
     { node: <span className="font-semibold text-neon">WebGL</span> },
@@ -41,14 +42,14 @@ const Home = () => {
           <div className="relative space-y-8">
             <p className="text-xs uppercase tracking-[0.6em] text-neon">{profile.title}</p>
             <TextType
-              text={[profile.name, 'SWE @ El Zatuna', 'Full-Stack Dev @ Mezatech', 'Tutor • Coach • Creator']}
+              text={[profile.name, 'CTO & Co-founder @ Datshy', 'SWE @ El Zatuna', 'Vice President @ MSP MIU', 'Tutor • Coach • Creator']}
               className="text-4xl font-semibold leading-tight text-white md:text-6xl"
               textColors={['#f2f7ff', '#00ffaa', '#00bcd4']}
               variableSpeed={{ min: 35, max: 90 }}
               pauseDuration={2200}
             />
             <p className="text-lg text-slate-200 md:text-xl">
-              SWE @ El Zatuna | Full-Stack Developer @ Mezatech. I build and maintain large-scale platforms, enjoy solving real problems, and write clean, scalable code. Experienced in React.js, Laravel, Next.js, TypeScript, PHP, and more. I’ve shipped production projects for startups, tech clubs, and freelance clients, and I’m always learning, mentoring, and pushing for better code and better teams.
+              CTO & Co-founder @ Datshy | Software Engineer @ El Zatuna. I build and maintain web and mobile platforms, enjoy solving real problems, and write clean, scalable code. Experienced in React.js, Next.js, React Native, Node.js, NestJS, TypeScript, Laravel, and more. I’ve shipped production projects for startups, tech clubs, and freelance clients, and I’m always learning, mentoring, and pushing for better code and better teams.
             </p>
             <div className="flex flex-wrap gap-4">
               <DownloadResumeButton label="Download Resume" />
@@ -185,7 +186,7 @@ const Home = () => {
             <p className="text-xs uppercase tracking-[0.4em] text-neon">Extracurricular radar</p>
             <h3 className="text-xl font-semibold text-white">Leadership & Content</h3>
             <p className="text-sm text-slate-300">
-              Coaching MSP Tech Club teams, co-leading technical programs, and producing 40+ YouTube lessons (20k views, 1.5k watch hours).
+              Vice President of MSP Tech Club MIU, coaching teams and technical programs, and producing 50+ YouTube lessons (100k views, 4.5k+ watch hours).
             </p>
           </div>
           <div className="grid gap-2 text-sm text-slate-200">

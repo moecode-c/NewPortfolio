@@ -76,7 +76,7 @@ const About = () => {
         </p>
         <div className="space-y-4">
           {profile.experience.map((role) => (
-            <div key={role.role} className="rounded-3xl border border-white/5 bg-gradient-to-b from-[#041013] via-[#02080a] to-[#000] p-6">
+            <div key={`${role.role}-${role.company}`} className="rounded-3xl border border-white/5 bg-gradient-to-b from-[#041013] via-[#02080a] to-[#000] p-6">
               <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
                 <div>
                   <h3 className="text-xl font-semibold text-white">{role.role}</h3>
