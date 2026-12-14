@@ -1,6 +1,7 @@
 export const profile = {
   name: 'Mohammed Essam El Din',
   shortName: 'Mohammed Essam',
+  photo: '/assets/mohammed.webp',
   title: 'CTO & Co-founder @ Datshy | SWE @ El Zatuna | Vice President @ MSP MIU | Specialist @ Codeforces',
   tagline:
     'Full-Stack developer focused on building scalable, clean, and user-friendly systems.',
@@ -61,7 +62,7 @@ export const profile = {
       timeline: '01/2026 – Present',
       location: 'Cairo, Egypt',
       bullets: [
-        'Build and maintain a courses platform using Laravel, PHP, SQL, and Blade. Supporting 800+ students.',
+        'Build and maintain a courses platform using Laravel, PHP, SQL, and Blade. It has served 600 students.',
         'Deliver features in an Agile (Scrum) team, improving platform performance and usability.',
         'Scaffolded the intern management system and planned the development tasks for the 2026 internship programme.',
       ],
